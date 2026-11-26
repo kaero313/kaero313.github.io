@@ -45,9 +45,9 @@ MCP가 어떤 순서로 도구를 불러오고 실제 실행은 어디서 일어
   <img src="assets/img/mcp/bf-diagram-timeline.png" alt="Barrier-Free Mobility MCP 개발과 검증 순서" width="1900">
 </div>
 
-개발 순서도 이 기준에 맞췄다. 먼저 Mock 데이터로 전체 흐름을 만들고, 실제 공공 API를 붙이고, 실패 처리와 사용자 답변, 운영 기능 순서로 넓혀갔다. 기능을 하나 붙일 때마다 정상 케이스보다 실패했을 때 어떤 결과가 나와야 하는지를 먼저 정했다.
+6월 말에 시작해서 8월 실제 공공 API 재검증까지 이 순서로 진행했고, 10월에 개발 하네스를 정비했다. 기능을 하나 붙일 때마다 정상 케이스보다 실패했을 때 어떤 결과가 나와야 하는지를 먼저 정했다.
 
-> 목표와 지원 범위는 [프로젝트 목표와 운영 기준](https://torpid-icon-d8a.notion.site/39f4054272b58198b8c4f42119dfba4c)에, 개발 단계별 검증 기준은 [개발과 검증 타임라인](https://torpid-icon-d8a.notion.site/39f4054272b581759251ea2a3eee5aa9)에 정리해뒀다.
+- [개발과 검증 타임라인](https://torpid-icon-d8a.notion.site/39f4054272b581759251ea2a3eee5aa9) &nbsp;&nbsp;/&nbsp;&nbsp; [프로젝트 목표와 운영 기준](https://torpid-icon-d8a.notion.site/39f4054272b58198b8c4f42119dfba4c)
 
 <br/>
 
