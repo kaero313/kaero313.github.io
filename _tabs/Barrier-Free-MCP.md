@@ -4,6 +4,7 @@ title: Barrier-Free MCP
 icon: fas fa-train-subway
 order: 2
 image: /assets/img/og/barrier-free-mcp-v2.jpg
+description: 공공데이터로 서울 지하철 교통약자 이동 MCP 서버를 만든 기록
 mermaid: true
 ---
 
