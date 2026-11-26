@@ -3,7 +3,7 @@
 title: Barrier-Free MCP
 icon: fas fa-train-subway
 order: 2
-image: /assets/img/og/barrier-free-mcp.jpg
+image: /assets/img/og/barrier-free-mcp-v2.jpg
 mermaid: true
 ---
 
