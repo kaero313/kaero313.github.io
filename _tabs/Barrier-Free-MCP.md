@@ -25,6 +25,8 @@ MCP가 어떤 순서로 도구를 불러오고 실제 실행은 어디서 일어
 <br/><br/>
 그래서 방향을 바꿨다. 공공 API를 대신 호출해주는 서버가 아니라, 최단경로 API가 주는 경로 후보에 시설과 가동 정보를 붙이고 확인된 근거 안에서만 답하는 **Barrier-Free Mobility MCP**를 만들었다.
 
+> 잘 모르겠으면 잘 모르겠다고 답하는 서버를 만들고 싶었다.
+
 - 소스 코드: [GitHub 저장소](https://github.com/kaero313/barrier-free-mobility-mcp)
 - 전체 기록 허브: [Barrier-Free Mobility MCP](https://torpid-icon-d8a.notion.site/Barrier-Free-Mobility-MCP-39f4054272b58145b90ed07cd4f38ce0)
 
@@ -34,8 +36,6 @@ MCP가 어떤 순서로 도구를 불러오고 실제 실행은 어디서 일어
 ---
 
 목표는 "가장 안전한 경로"를 대신 결정해주는 서비스가 아니었다. 지금 확인할 수 있는 데이터로 이동에 필요한 조건을 점검하고, 확인하지 못한 부분은 사용자에게 숨기지 않는 것. 이게 전부다.
-
-> 잘 모르겠으면 잘 모르겠다고 답하는 서버를 만들고 싶었다.
 
 그래서 몇 가지 기준을 먼저 잡았다.
 
