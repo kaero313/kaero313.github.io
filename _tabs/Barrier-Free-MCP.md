@@ -61,11 +61,11 @@ MCP가 어떤 순서로 도구를 불러오고 실제 실행은 어디서 일어
 
 | 영역 | 구성 | 하는 일 |
 | :--- | :--- | :--- |
-| MCP | FastMCP, Pydantic | 도구 입출력과 Agent가 사용할 기능 정의 |
-| Backend | Async Python, HTTP Client | 여러 API 호출과 경로별 정보 조합 |
-| Data | 공공데이터 소스 5개, Normalizer | 서로 다른 응답 형식과 상태값 정리 |
-| 판단 | Rule Engine, Evidence Model | 이동 조건과 확인된 근거를 기준으로 위험도 계산 |
-| Ops | Memory/Redis 캐시, 인증, Docker | 외부 API 실패 대응과 운영 상태 확인 |
+| 도구 | FastMCP, Pydantic | 도구 8개의 입출력과 기능 정의 |
+| 정보 조합 | Async Python, HTTP Client | 여러 API 호출과 경로별 정보 조합 |
+| 데이터 정규화 | 공공데이터 5개 소스 | 서로 다른 응답 형식과 상태값 정리 |
+| 이동 판단 | 규칙 엔진, 근거 모델 | 이동 조건과 확인된 근거로 위험도 계산 |
+| 운영 | 메모리/Redis 캐시, 인증, Docker | 외부 API 실패 대응과 운영 상태 확인 |
 
 ## 사용한 공공 API
 
