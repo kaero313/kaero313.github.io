@@ -5,7 +5,6 @@ icon: fas fa-train-subway
 order: 2
 image: /assets/img/og/barrier-free-mcp-v2.jpg
 description: 공공데이터로 서울 지하철 교통약자 이동 MCP 서버를 만든 기록
-mermaid: true
 ---
 
 <div align="center">
@@ -54,17 +53,9 @@ MCP가 어떤 순서로 도구를 불러오고 실제 실행은 어디서 일어
 # 전체 아키텍처
 ---
 
-```mermaid
-flowchart LR
-    U["사용자 질문"] --> H["AI Agent<br/>MCP Client"]
-    H --> M["MCP Server<br/>조회 · 판단 · 답변"]
-    M --> A["공공데이터 연동<br/>5개 Source"]
-    A --> N["데이터 정리<br/>지원 범위 확인"]
-    N --> E["이동 근거<br/>위험도 계산"]
-    E --> R["구조화 결과<br/>사용자용 답변"]
-    R --> H
-    M <--> O["Cache · 인증<br/>Health · Metrics"]
-```
+<div align="center">
+  <img src="assets/img/mcp/architecture.png" alt="Barrier-Free Mobility MCP 아키텍처" width="1900">
+</div>
 
 겉으로 보면 MCP 도구가 공공 API를 호출하는 단순한 구조지만, 내부에서는 데이터 조회와 이동 판단을 분리했다.
 
