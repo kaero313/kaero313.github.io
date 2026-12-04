@@ -113,6 +113,8 @@ MCP가 어떤 순서로 도구를 불러오고 실제 실행은 어디서 일어
 ## 사용자 답변도 서버가 만든다
 
 서버가 정확한 JSON을 돌려줘도, LLM 클라이언트가 결과를 다시 요약하면서 미확인 정보나 기준 시각을 빼먹을 수 있다. 일반 사용자용 답변(`user_message`)까지 서버가 만들고, 클라이언트는 이걸 기준으로 쓰게 했다.
+<br/><br/>
+일반 사용자도 MCP 클라이언트 없이 써볼 수 있게, 이 서버를 부르는 웹 에이전트도 [따로 만들었다](https://github.com/kaero313/barrier-free-mobility-agent). 판단은 MCP에만 두고 에이전트는 도구를 부르는 일만 맡는데, 어떤 도구를 부를지도 모델이 아니라 코드가 정한다. MCP 답변을 화면에 보여줄 때 `user_message`가 원문과 한 글자라도 다르면 에러가 난다.
 
 <div align="center">
   <img src="assets/img/mcp/barrier-free-live-answer.png" alt="실제 공공 API 데이터로 생성한 교통약자 이동 답변" width="1400">
