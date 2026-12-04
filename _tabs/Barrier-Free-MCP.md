@@ -124,7 +124,7 @@ MCP가 어떤 순서로 도구를 불러오고 실제 실행은 어디서 일어
 
 대표 질문마다 이 답변에 "안전하게 이동 가능합니다", "문제 없습니다" 같은 단정 표현이나 `risk_level` 같은 내부 필드명이 섞이면 테스트가 깨지게 해뒀다.
 
-> 이동 근거 판단과 Agent 답변 계약은 [Evidence 기반 판단과 MCP 계약](https://torpid-icon-d8a.notion.site/39f4054272b5815e9cadc4bccb821ba0)에 정리해뒀다.
+> 이동 근거 판단과 답변 계약은 [근거 기반 판단과 MCP 계약](https://torpid-icon-d8a.notion.site/39f4054272b5815e9cadc4bccb821ba0)에, 테스트와 사용성 검증은 [테스트·성능·사용성 검증](https://torpid-icon-d8a.notion.site/39f4054272b581748a2ad7dcedccea9a)에 정리해뒀다.
 
 <br/>
 
