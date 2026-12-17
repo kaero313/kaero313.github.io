@@ -142,7 +142,7 @@ Claude Code·Codex로 역할별 멀티 에이전트와 스킬을 구성해서 �
   <img src="assets/img/ai-trade-manager/dashboard-current.png" alt="AI Trade Manager 메인 대시보드" width="1500">
 </div>
 
-> AI 기반 시장 분석과 포트폴리오 리스크를 한눈에 관리하는 트레이딩 운영 화면
+> AI 시장 분석과 포트폴리오 리스크를 같이 보는 운영 화면
 
 - 운영 상태 및 시장 심리와 트레이딩 차트
   - 공포탐욕 지수, 트렌드 강도, 변동성 경고를 묶어서 보여주고 RAG 뉴스로 탭 전환
@@ -155,7 +155,7 @@ Claude Code·Codex로 역할별 멀티 에이전트와 스킬을 구성해서 �
   <img src="assets/img/ai-trade-manager/ai-banker-chat.png" alt="AI 뱅커 채팅 화면" width="1500">
 </div>
 
-> AI와 대화를 통하여 포트폴리오를 분석하는 화면
+> AI와 대화하면서 포트폴리오를 분석하는 화면
 
 - 분석 파이프라인 멀티 에이전트
   - LangGraph로 supervisor, RAG, quant, reviewer를 나눠서 실행
@@ -168,7 +168,7 @@ Claude Code·Codex로 역할별 멀티 에이전트와 스킬을 구성해서 �
   <img src="assets/img/ai-trade-manager/portfolio-page.png" alt="포트폴리오 분석 화면" width="1500">
 </div>
 
-> 잔고 조회 및 손익과 리스크를 시간 흐름으로 추적하는 화면
+> 잔고를 조회하고 손익과 리스크를 시간 흐름으로 추적하는 화면
 
 - 계좌 자산 현황 및 종목별 수익
   - 총 자산, 총 손익, 현금 잔고, 보유 종목 수를 Upbit 계좌 기준으로 출력
